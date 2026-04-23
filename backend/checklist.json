@@ -1,0 +1,72 @@
+[
+  {
+    "id": "MOD-A-1.1",
+    "item": "Cloud & AI Adoption Business Strategy: Partner must demonstrate two specific assessments for two unique customers within the last 12 months to show both customer Business and FinOps outcomes.",
+    "category": "Module A - Readiness and Foundation"
+  },
+  {
+    "id": "MOD-A-1.2",
+    "item": "Cloud & AI Adoption Plan: Partner must provide cost management Report with pricing calculator output AND DevOps Capability Assessment for two unique customer projects in the past 12 months.",
+    "category": "Module A - Readiness and Foundation"
+  },
+  {
+    "id": "MOD-A-2.1",
+    "item": "Security & Governance Tooling: Partner must demonstrate a security baseline using Microsoft Defender for Cloud or third-party solution and Cloud Adoption Security Review for two unique customers.",
+    "category": "Module A - Design and Govern"
+  },
+  {
+    "id": "MOD-A-2.2",
+    "item": "Well-Architected Workloads: Partner must provide Well-Architected Review completed before deployment for two unique customer projects in the past 12 months.",
+    "category": "Module A - Design and Govern"
+  },
+  {
+    "id": "MOD-A-3.1",
+    "item": "Repeatable Deployment: Partner must demonstrate Azure Landing Zone deployment with Identity, Networking, and Resource Organization for two unique customers using Bicep, Terraform, or ARM templates.",
+    "category": "Module A - Manage and Optimize"
+  },
+  {
+    "id": "MOD-A-3.2",
+    "item": "Plan for Skilling: Partner must provide a skilling plan for two unique customer engagements in the last 12 months including technical roles and knowledge transfer resources.",
+    "category": "Module A - Manage and Optimize"
+  },
+  {
+    "id": "MOD-A-3.3",
+    "item": "Operations Management Tooling: Partner must demonstrate Azure Monitor, Azure Automation, or Azure Backup for two unique customers. May be skipped for Analytics on Azure if no tooling is deployed.",
+    "category": "Module A - Manage and Optimize"
+  },
+  {
+    "id": "MOD-B-1.1",
+    "item": "Analytics Portfolio Assessment: Partner must demonstrate assessment covering Business need, Application Landscape, Performance Benchmarks, User Personas, and Skilling Plan for three unique customers within 24 months.",
+    "category": "Module B - Assess"
+  },
+  {
+    "id": "MOD-B-2.1",
+    "item": "Solution Design: Partner must provide solution designs covering Ingestion Engine, Data Storage, Encryption, Security, Analytics Service (Azure Synapse OR Azure Databricks OR Microsoft Fabric OR Dedicated SQL Pool), DevOps, and Azure Landing Zone for three unique customers within 24 months.",
+    "category": "Module B - Design and PoC"
+  },
+  {
+    "id": "MOD-B-2.2",
+    "item": "Azure Well-Architected Review: Partner must provide exported results for two of five pillars in the Core Well-Architected Review for three customers within the last 12 months.",
+    "category": "Module B - Design and PoC"
+  },
+  {
+    "id": "MOD-B-2.3",
+    "item": "Proof of Concept or Pilot: Partner must provide three completed analytics POCs or pilots using Azure Synapse Analytics OR Azure Databricks OR Microsoft Fabric OR Dedicated SQL Pool within 24 months.",
+    "category": "Module B - Design and PoC"
+  },
+  {
+    "id": "MOD-B-3.1",
+    "item": "Deployment: Partner must provide deployment evidence for three unique customers with full project documentation including SOW, architecture diagrams, HLD/LLD, and as-built documentation within 24 months.",
+    "category": "Module B - Deployment"
+  },
+  {
+    "id": "MOD-B-4.1",
+    "item": "Service Validation and Testing: Partner must provide testing and performance validation documentation with customer sign-off for three unique customers within 24 months.",
+    "category": "Module B - Review and Release"
+  },
+  {
+    "id": "MOD-B-4.2",
+    "item": "Post-deployment Documentation: Partner must provide post-deployment documentation including Standard Operating Procedures for three unique customers within 24 months.",
+    "category": "Module B - Review and Release"
+  }
+]
